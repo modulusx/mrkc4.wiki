@@ -294,15 +294,13 @@ If you're considering adding your company to this list, you should also submit a
 |Zumba Fitness|<a href="http://www.zumba.com" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;www.zumba.com</a>|Uses gruntjs to run several pre-commit tasks, and frisbyjs for testing their APIs|
 |Zendesk|<a href="http://radar.zendesk.com/" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;radar.zendesk.com</a>|Zendesk uses node.js to power real time updates to web and applications, making our applications feel more responsive.|
 |Sourcey|<a href="http://sourcey.com" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;sourcey.com</a>|Node.js is used in a number of our open source projects including Symple and LibSourcey.|
-||
-||
-||
-|## Projects on GitHub|
-||
-|This lists Node.js-related projects hosted on [GitHub](http://github.com). If the project is actually a Node.js module _(something which can **only** be run by being included into another project)_ then it belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._|
-||
+
+
+
+## Projects on GitHub|This lists Node.js-related projects hosted on [GitHub](http://github.com). If the project is actually a Node.js module _(something which can **only** be run by being included into another project)_ then it belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._|
+
 |Project|Link|Notes|
-|-------|----|-----|
+|-------+----+-----|
 |Ajax IM|<a href="http://github.com/endtwist/AjaxIM" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;endtwist/AjaxIM</a>|Ajax IM is an instant messaging server and framework for the browser.|
 |Alligator|<a href="http://github.com/mrohad/Alligator" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;mrohad/Alligator</a>|Application Server on top of NodeJS _(JSSP and SSJS support)_|
 |angular-drywall|<a href="http://github.com/arthurkao/angular-drywall" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;arthurkao/angular-drywall</a>|[Angular-Drywall](http://arthurkao.github.io/angular-drywall/), a MEAN stack starter user management web app. [Try me](http://angular-drywall.arthurkao.io).|
@@ -398,13 +396,12 @@ If you're considering adding your company to this list, you should also submit a
 |yamr|<a href="http://github.com/poops/yamr" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;poops/yamr</a>|The open source multi-user/multi-room chat application used by [yamr.net](http://yamr.net).|
 |zztmmo|<a href="http://github.com/marak/zztmmo" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;marak/zztmmo</a>|a zzt based massive multiplayer online game built in node.js and<br/>jQuery _(currently only single player)_|
 |Symple Server|<a href="https://github.com/sourcey/symple-server-node" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;sourcey/symple-server-node</a>|The Symple node.js server connects clients and routes messages using the Symple protocol.|
-||
-|## Websites and Applications|
-||
-|This list is for websites and applications that are powered by node.js. If you've created a module _(something which can **only** be run by being included into another project)_ then your project belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._|
-||
+
+## Websites and Applications
+This list is for websites and applications that are powered by node.js. If you've created a module _(something which can **only** be run by being included into another project)_ then your project belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._
+
 |Wesbites/Apps|Link|Notes|
-|-------------|----|-----|
+|-------------+----+-----|
 |&! (andbang)|<a href="http://andbang.com" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;andbang.com</a>|Realtime mind-meldification for teams.|
 |64squares|<a href="http://64sq.com" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;64sq.com</a>|real time live chess running on node + socket.io with facebook - by weepy|
 |7 Minutes Chrono|<a href="http://www.7minuteschrono.com" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;www.7minuteschrono.com</a>|A speed-dating chat application. Uses websockets and node.js|
