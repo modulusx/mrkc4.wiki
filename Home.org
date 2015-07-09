@@ -1,4 +1,4 @@
-## Companies:
+**Companies:
 
 If you're considering adding your company to this list, you should also submit a logo and quote for the http://nodejs.org/industry/ page.  See https://github.com/joyent/node-in-the-industry.  Thanks.
 
@@ -297,7 +297,9 @@ If you're considering adding your company to this list, you should also submit a
 
 
 
-## Projects on GitHub|This lists Node.js-related projects hosted on [GitHub](http://github.com). If the project is actually a Node.js module _(something which can **only** be run by being included into another project)_ then it belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._|
+** Projects on GitHub
+
+This lists Node.js-related projects hosted on [GitHub](http://github.com). If the project is actually a Node.js module _(something which can **only** be run by being included into another project)_ then it belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._|
 
 |Project|Link|Notes|
 |-------+----+-----|
@@ -397,7 +399,8 @@ If you're considering adding your company to this list, you should also submit a
 |zztmmo|<a href="http://github.com/marak/zztmmo" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;marak/zztmmo</a>|a zzt based massive multiplayer online game built in node.js and<br/>jQuery _(currently only single player)_|
 |Symple Server|<a href="https://github.com/sourcey/symple-server-node" target="_blank"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png" width="12px" height="12px"/>&nbsp;sourcey/symple-server-node</a>|The Symple node.js server connects clients and routes messages using the Symple protocol.|
 
-## Websites and Applications
+** Websites and Applications
+
 This list is for websites and applications that are powered by node.js. If you've created a module _(something which can **only** be run by being included into another project)_ then your project belongs on the [modules page](https://github.com/joyent/node/wiki/Modules) instead. _If you spot modules here, feel free to remove them._
 
 |Wesbites/Apps|Link|Notes|
